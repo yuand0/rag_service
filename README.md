@@ -1,12 +1,12 @@
 # RAG 知识库问答系统
 
-基于 FastAPI + Chroma + LangChain + C++ 组件的生产级 RAG 知识库问答系统。
+基于 FastAPI + Chroma + LangChain + C++ 组件的可部署的 RAG 知识库问答原型。
 
 ## 核心特性
-- C++ 高性能底座：通过 pybind11 接入 C++ 分词器与余弦相似度计算，比纯 Python 快 5-8 倍。
+- C++ 高性能底座：通过 pybind11 接入 C++ 分词器与余弦相似度计算，并提供 C++ 与 Python 的基准对比（见 benchmarks/）。
 - 双路检索增强：集成 BGE-reranker 重排序与 HyDE（假设文档嵌入）提升检索召回率。
-- 生产级容器化：多阶段构建 Dockerfile，解决 C++ .so 动态链接与模型离线加载问题。
-- 全链路监控：统一 request_id 日志追踪 + Prometheus 指标暴露。
+- 生产级容器化：Docker 容器化，处理 .so 与模型缓存，解决 C++ .so 动态链接与模型离线加载问题。
+- 全链路监控：统一异常处理与结构化错误响应。
 
 ## 技术栈
 FastAPI, ChromaDB, LangChain, pybind11, Docker, Locust, DeepSeek API
