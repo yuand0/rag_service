@@ -8,5 +8,15 @@
   {"query": "无监督学习有哪些常见算法？", "expected_keywords": ["无监督学习", "聚类", "降维"]},
   {"query": "深度学习和机器学习是什么关系？", "expected_keywords": ["深度学习", "机器学习", "分支"]},
   {"query": "人工智能是什么？", "expected_keywords": ["人工智能", "计算机科学", "智能"]},
-  {"query": "机器学习算法如何工作？", "expected_keywords": ["机器学习", "数据", "规律"]}
+  {"query": "机器学习算法如何工作？", "expected_keywords": ["机器学习", "数据", "规律"]},
+  {"query": "LSTM 解决了 RNN 的什么问题？", "expected_keywords": ["梯度消失", "长依赖"]},
+  {"query": "dropout 的作用是什么？", "expected_keywords": ["过拟合", "正则"]},
+  {"query": "BERT 和 GPT 的预训练目标有什么区别？", "expected_keywords": ["掩码", "自回归"]},
+  {"query": "卷积核权值共享有什么好处？", "expected_keywords": ["参数量", "平移"]},
+  {"query": "推荐系统的召回和排序分别做什么？", "expected_keywords": ["候选", "精排"]},
+  {"query": "自注意力的计算复杂度随序列长度怎么变？", "expected_keywords": ["平方"]},
+  {"query": "什么是冷启动？", "expected_keywords": ["新用户", "行为"]},
+  {"query": "L1 和 L2 正则化有什么区别？", "expected_keywords": ["稀疏", "权重衰减"]},
+  {"query": "池化层的作用是什么？", "expected_keywords": ["降采样", "鲁棒"]},
+  {"query": "位置编码解决什么问题？", "expected_keywords": ["顺序"]}
 ]
